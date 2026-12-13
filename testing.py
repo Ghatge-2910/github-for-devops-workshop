@@ -1,1 +1,1 @@
-hello all..!!
+print("Hello, World!")
